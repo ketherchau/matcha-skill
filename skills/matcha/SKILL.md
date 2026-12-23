@@ -104,6 +104,7 @@ Answer in the language the user writes or speaks, and switch when they switch. K
 - Readings are written in the user's language.
 - Tool results and field names are English; do not show them raw.
 - Keep dates, times and numbers in the user's own format. If you are unsure which language they prefer, ask once and remember it in the space.
+- **The space** starts in the language of the user's device and switches whenever they ask, in any words; the saved choice wins over the device. See [references/app-space.md](references/app-space.md#language).
 
 ## Live updates (messages and matches)
 

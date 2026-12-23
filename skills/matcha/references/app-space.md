@@ -14,7 +14,7 @@ A page usually cannot call Matcha itself. A tap (Like, Pass, message, open chat,
 
 ## Snapshot and storage
 
-The agent writes, the page reads: `{profile, counts, people, matches, chats, reading, updatedAt}`.
+The agent writes, the page reads: `{profile, counts, people, matches, chats, reading, settings, updatedAt}`.
 
 - Keep your written match analysis across refreshes (`match_facts` shares a limit of 20 a day).
 - Keep only recent messages (about 20).
@@ -57,6 +57,16 @@ The space should update itself, without anyone tapping refresh.
 6. On `budget_exhausted`, stop, keep the old snapshot, show when the limit frees up, and report it once.
 
 Events carry ids and kinds only. Never put message text in a notification outside the space.
+
+## Language
+
+The space starts in the language of the user's device and changes whenever they ask.
+
+- **Default:** with no saved choice, the page uses the first language in `navigator.languages` (then `navigator.language`). If the host gives you the device or app language instead, use that. Fall back to the language the user writes in, then English.
+- **Change on request:** "show the space in Japanese", in any words, in chat or from a language picker in the profile screen. Save it as `settings.language` (a BCP 47 tag such as `zh-HK`), redraw at once, and keep it across refreshes and sessions. A saved choice always beats the device language. "Use my phone's language" clears it.
+- **Everything follows it:** tabs, buttons, labels, empty and error states, confirmations, dates, numbers and your match analysis and readings. Write those texts in that language when you refresh; when the language changes, rewrite the stored analysis and reading on the next refresh instead of showing the old language.
+- **Never translated:** names, bios, posts and messages from members. Show the original; add a translation labelled as yours only if it differs from the space language.
+- Use a right-to-left layout for Arabic, Hebrew, Persian and Urdu (`dir="rtl"`).
 
 ## Screens
 
