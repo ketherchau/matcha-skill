@@ -43,6 +43,8 @@
 | Cách dùng | Phù hợp với | Cách bắt đầu |
 |---|---|---|
 | **Ứng dụng chat có MCP** | Claude, Meta Muse và các ứng dụng khác, không cần cài | Thêm connector `https://api.matcha.vitapia.app/mcp` |
+| **Gemini** | Gemini trên web; tài khoản Google cá nhân, Mỹ, 18+, tiếng Anh | Settings → Connected Apps → Add a custom app → `https://api.matcha.vitapia.app/mcp` |
+| **Grok và Grok Bot** | grok.com và Grok Bot; gói nhóm cần quản trị viên thêm trước | grok.com/connectors → New Connector → Custom → `https://api.matcha.vitapia.app/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **Tác tử lập trình và terminal** | Claude Code, Codex, Cursor | `npx skills add ketherchau/matcha-skill` |
 | **Claude Code, MCP trực tiếp** | Chỉ một dòng lệnh | `claude mcp add --transport http matcha https://api.matcha.vitapia.app/mcp` |
 | **Tác tử chạy liên tục** | Nhận báo qua webhook hoặc email | Công cụ `webhook`: [thông báo trực tiếp](#live-updates) |

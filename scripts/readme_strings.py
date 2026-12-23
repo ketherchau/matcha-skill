@@ -20,6 +20,8 @@ Dating apps are tiring: endless swiping, dry bios, and feeds built to keep you s
 | Setup | Best for | How to start |
 |---|---|---|
 | **Any MCP chat app** | Claude, Meta Muse and others, nothing to install | Add the connector `{API}/mcp` |
+| **Gemini** | Gemini web app; personal Google account, US, 18+, English | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok and Grok Bot** | grok.com and Grok Bot; on team plans an admin adds it first | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **Coding and terminal agents** | Claude Code, Codex, Cursor | `npx skills add {REPO}` |
 | **Claude Code, direct MCP** | One-line setup | `claude mcp add --transport http matcha {API}/mcp` |
 | **Always-on agents** | Alerts by webhook or email | The `webhook` tool: [live updates](#live-updates) |
@@ -153,6 +155,8 @@ T['zh-TW'] = dict(
 | 方式 | 適合 | 如何開始 |
 |---|---|---|
 | **任何 MCP 聊天 App** | Claude、Meta Muse 等，免安裝 | 新增連接器 `{API}/mcp` |
+| **Gemini** | Gemini 網頁版；個人 Google 帳戶、美國、18 歲以上、英文介面 | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok 與 Grok Bot** | grok.com 及 Grok Bot；團隊方案需管理員先新增 | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **程式開發與終端機代理** | Claude Code、Codex、Cursor | `npx skills add {REPO}` |
 | **Claude Code 直接連 MCP** | 一行完成 | `claude mcp add --transport http matcha {API}/mcp` |
 | **常駐代理** | 用 webhook 或電子郵件接收通知 | 使用 `webhook` 工具：[即時通知](#live-updates) |
@@ -286,6 +290,8 @@ T['zh-CN'] = dict(
 | 方式 | 适合 | 如何开始 |
 |---|---|---|
 | **任意 MCP 聊天 App** | Claude、Meta Muse 等，免安装 | 添加连接器 `{API}/mcp` |
+| **Gemini** | Gemini 网页版；个人 Google 账号、美国、18 岁以上、英文界面 | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok 与 Grok Bot** | grok.com 及 Grok Bot；团队套餐需管理员先添加 | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **编程与终端代理** | Claude Code、Codex、Cursor | `npx skills add {REPO}` |
 | **Claude Code 直连 MCP** | 一行完成 | `claude mcp add --transport http matcha {API}/mcp` |
 | **常驻代理** | 通过 webhook 或邮件接收提醒 | 使用 `webhook` 工具：[实时提醒](#live-updates) |
@@ -419,6 +425,8 @@ T['ja'] = dict(
 | 方法 | 向いている用途 | 始め方 |
 |---|---|---|
 | **MCP 対応チャットアプリ** | Claude、Meta Muse など。インストール不要 | コネクタを追加： `{API}/mcp` |
+| **Gemini** | Gemini ウェブ版。個人の Google アカウント、米国、18 歳以上、英語 | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok と Grok Bot** | grok.com と Grok Bot。チームプランは管理者が先に追加 | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **コーディング／ターミナルエージェント** | Claude Code、Codex、Cursor | `npx skills add {REPO}` |
 | **Claude Code から MCP 直接接続** | 1行で完了 | `claude mcp add --transport http matcha {API}/mcp` |
 | **常時稼働エージェント** | webhook またはメールで通知 | `webhook` ツール：[ライブ通知](#live-updates) |
@@ -552,6 +560,8 @@ T['ko'] = dict(
 | 방식 | 이런 경우 | 시작하기 |
 |---|---|---|
 | **MCP 채팅 앱** | Claude, Meta Muse 등, 설치 불필요 | 커넥터 추가: `{API}/mcp` |
+| **Gemini** | Gemini 웹 앱, 개인 Google 계정, 미국, 18세 이상, 영어 | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok 및 Grok Bot** | grok.com 및 Grok Bot, 팀 요금제는 관리자가 먼저 추가 | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **코딩·터미널 에이전트** | Claude Code, Codex, Cursor | `npx skills add {REPO}` |
 | **Claude Code에서 MCP 직접 연결** | 한 줄 설정 | `claude mcp add --transport http matcha {API}/mcp` |
 | **상시 실행 에이전트** | webhook 또는 이메일 알림 | `webhook` 도구: [실시간 알림](#live-updates) |
@@ -685,6 +695,8 @@ Las apps de citas cansan: deslizar sin fin, biografías sosas y muros hechos par
 | Opción | Ideal para | Cómo empezar |
 |---|---|---|
 | **Cualquier chat con MCP** | Claude, Meta Muse y otros, sin instalar nada | Añade el conector `{API}/mcp` |
+| **Gemini** | Gemini web; cuenta personal de Google, EE. UU., 18+, en inglés | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok y Grok Bot** | grok.com y Grok Bot; en planes de equipo, primero lo añade un admin | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **Agentes de código y terminal** | Claude Code, Codex, Cursor | `npx skills add {REPO}` |
 | **Claude Code, MCP directo** | Una sola línea | `claude mcp add --transport http matcha {API}/mcp` |
 | **Agentes siempre activos** | Avisos por webhook o correo | La herramienta `webhook`: [avisos en vivo](#live-updates) |
@@ -818,6 +830,8 @@ Les applis de rencontre fatiguent : swipes sans fin, bios ternes et fils conçus
 | Méthode | Idéal pour | Pour commencer |
 |---|---|---|
 | **Tout chat compatible MCP** | Claude, Meta Muse et autres, rien à installer | Ajoutez le connecteur `{API}/mcp` |
+| **Gemini** | Gemini sur le web ; compte Google personnel, États-Unis, 18+, en anglais | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok et Grok Bot** | grok.com et Grok Bot ; en équipe, un admin l'ajoute d'abord | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **Agents de code et de terminal** | Claude Code, Codex, Cursor | `npx skills add {REPO}` |
 | **Claude Code, MCP direct** | Une seule ligne | `claude mcp add --transport http matcha {API}/mcp` |
 | **Agents toujours actifs** | Alertes par webhook ou e-mail | L'outil `webhook` : [alertes en direct](#live-updates) |
@@ -951,6 +965,8 @@ Dating-Apps ermüden: endloses Swipen, blasse Profile und Feeds, die dich beim S
 | Weg | Geeignet für | So geht's los |
 |---|---|---|
 | **Jede Chat-App mit MCP** | Claude, Meta Muse u. a., ohne Installation | Connector hinzufügen: `{API}/mcp` |
+| **Gemini** | Gemini im Web; privates Google-Konto, USA, ab 18, auf Englisch | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok und Grok Bot** | grok.com und Grok Bot; in Team-Tarifen fügt ein Admin ihn zuerst hinzu | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **Coding- und Terminal-Agenten** | Claude Code, Codex, Cursor | `npx skills add {REPO}` |
 | **Claude Code, direkt per MCP** | Eine Zeile | `claude mcp add --transport http matcha {API}/mcp` |
 | **Dauerhaft laufende Agenten** | Hinweise per Webhook oder E-Mail | Das Werkzeug `webhook`: [Live-Updates](#live-updates) |
@@ -1084,6 +1100,8 @@ Apps de namoro cansam: deslizar sem fim, bios sem graça e feeds feitos para pre
 | Opção | Ideal para | Como começar |
 |---|---|---|
 | **Qualquer chat com MCP** | Claude, Meta Muse e outros, nada a instalar | Adicione o conector `{API}/mcp` |
+| **Gemini** | Gemini na web; conta Google pessoal, EUA, 18+, em inglês | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok e Grok Bot** | grok.com e Grok Bot; em planos de equipe, um admin adiciona antes | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **Agentes de código e terminal** | Claude Code, Codex, Cursor | `npx skills add {REPO}` |
 | **Claude Code, MCP direto** | Uma linha só | `claude mcp add --transport http matcha {API}/mcp` |
 | **Agentes sempre ativos** | Avisos por webhook ou e-mail | A ferramenta `webhook`: [avisos ao vivo](#live-updates) |
@@ -1217,6 +1235,8 @@ T['vi'] = dict(
 | Cách dùng | Phù hợp với | Cách bắt đầu |
 |---|---|---|
 | **Ứng dụng chat có MCP** | Claude, Meta Muse và các ứng dụng khác, không cần cài | Thêm connector `{API}/mcp` |
+| **Gemini** | Gemini trên web; tài khoản Google cá nhân, Mỹ, 18+, tiếng Anh | Settings → Connected Apps → Add a custom app → `{API}/mcp` |
+| **Grok và Grok Bot** | grok.com và Grok Bot; gói nhóm cần quản trị viên thêm trước | grok.com/connectors → New Connector → Custom → `{API}/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **Tác tử lập trình và terminal** | Claude Code, Codex, Cursor | `npx skills add {REPO}` |
 | **Claude Code, MCP trực tiếp** | Chỉ một dòng lệnh | `claude mcp add --transport http matcha {API}/mcp` |
 | **Tác tử chạy liên tục** | Nhận báo qua webhook hoặc email | Công cụ `webhook`: [thông báo trực tiếp](#live-updates) |

@@ -43,6 +43,8 @@
 | 方式 | 适合 | 如何开始 |
 |---|---|---|
 | **任意 MCP 聊天 App** | Claude、Meta Muse 等，免安装 | 添加连接器 `https://api.matcha.vitapia.app/mcp` |
+| **Gemini** | Gemini 网页版；个人 Google 账号、美国、18 岁以上、英文界面 | Settings → Connected Apps → Add a custom app → `https://api.matcha.vitapia.app/mcp` |
+| **Grok 与 Grok Bot** | grok.com 及 Grok Bot；团队套餐需管理员先添加 | grok.com/connectors → New Connector → Custom → `https://api.matcha.vitapia.app/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **编程与终端代理** | Claude Code、Codex、Cursor | `npx skills add ketherchau/matcha-skill` |
 | **Claude Code 直连 MCP** | 一行完成 | `claude mcp add --transport http matcha https://api.matcha.vitapia.app/mcp` |
 | **常驻代理** | 通过 webhook 或邮件接收提醒 | 使用 `webhook` 工具：[实时提醒](#live-updates) |

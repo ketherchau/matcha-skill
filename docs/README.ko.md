@@ -43,6 +43,8 @@
 | 방식 | 이런 경우 | 시작하기 |
 |---|---|---|
 | **MCP 채팅 앱** | Claude, Meta Muse 등, 설치 불필요 | 커넥터 추가: `https://api.matcha.vitapia.app/mcp` |
+| **Gemini** | Gemini 웹 앱, 개인 Google 계정, 미국, 18세 이상, 영어 | Settings → Connected Apps → Add a custom app → `https://api.matcha.vitapia.app/mcp` |
+| **Grok 및 Grok Bot** | grok.com 및 Grok Bot, 팀 요금제는 관리자가 먼저 추가 | grok.com/connectors → New Connector → Custom → `https://api.matcha.vitapia.app/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **코딩·터미널 에이전트** | Claude Code, Codex, Cursor | `npx skills add ketherchau/matcha-skill` |
 | **Claude Code에서 MCP 직접 연결** | 한 줄 설정 | `claude mcp add --transport http matcha https://api.matcha.vitapia.app/mcp` |
 | **상시 실행 에이전트** | webhook 또는 이메일 알림 | `webhook` 도구: [실시간 알림](#live-updates) |

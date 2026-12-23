@@ -43,6 +43,8 @@ Les applis de rencontre fatiguent : swipes sans fin, bios ternes et fils conçus
 | Méthode | Idéal pour | Pour commencer |
 |---|---|---|
 | **Tout chat compatible MCP** | Claude, Meta Muse et autres, rien à installer | Ajoutez le connecteur `https://api.matcha.vitapia.app/mcp` |
+| **Gemini** | Gemini sur le web ; compte Google personnel, États-Unis, 18+, en anglais | Settings → Connected Apps → Add a custom app → `https://api.matcha.vitapia.app/mcp` |
+| **Grok et Grok Bot** | grok.com et Grok Bot ; en équipe, un admin l'ajoute d'abord | grok.com/connectors → New Connector → Custom → `https://api.matcha.vitapia.app/mcp` (Grok Bot: Connect apps → Add a custom connector) |
 | **Agents de code et de terminal** | Claude Code, Codex, Cursor | `npx skills add ketherchau/matcha-skill` |
 | **Claude Code, MCP direct** | Une seule ligne | `claude mcp add --transport http matcha https://api.matcha.vitapia.app/mcp` |
 | **Agents toujours actifs** | Alertes par webhook ou e-mail | L'outil `webhook` : [alertes en direct](#live-updates) |
